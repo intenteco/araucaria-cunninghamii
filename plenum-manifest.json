@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/taxa/araucaria-cunninghamii",
+  "@id": "https://ns.civics.au/ecopunk/entity/taxa/araucaria-cunninghamii",
   "slug": "araucaria-cunninghamii",
   "title": "Araucaria cunninghamii (Hoop pine)",
   "source_repo": "eco-intent",

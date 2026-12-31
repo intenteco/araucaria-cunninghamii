@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1071296,
-    "path": "\\\\?\\C:\\github\\eco-intent\\araucaria-cunninghamii\\dist\\araucaria-cunninghamii.10d",
+    "path": "\\/?/<workspace>/eco-intent/araucaria-cunninghamii/dist/araucaria-cunninghamii.10d",
     "sha256": "c1575507cfe5993ed0fdbb26425b25679701ed72b3cfe0668ba91e413d0a5c9f"
   },
   "textures": {
