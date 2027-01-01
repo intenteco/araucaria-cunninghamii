@@ -2,24 +2,24 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      8.521300315856934,
-      40.0,
-      8.521479606628418
+      8.518157005310059,
+      40.00497055053711,
+      8.522475242614746
     ],
     "bounds_min": [
-      -8.521539688110352,
-      0.0,
-      -8.521479606628418
+      -8.512557983398438,
+      0.00033939009881578386,
+      -8.532763481140137
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 65.89827728271484,
+    "camera_distance": 65.9039535522461,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
-      -0.00011968612670898438,
-      20.0,
-      0.0
+      0.002799510955810547,
+      20.002655029296875,
+      -0.0051441192626953125
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 64,
     "lighting": {
@@ -44,80 +44,80 @@
     },
     "materials": "canonical-MAT1",
     "normals": "authored",
-    "requested_camera_distance": 65.89827728271484,
+    "requested_camera_distance": 65.9039535522461,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
-    "triangle_count": 77440,
-    "vertex_count": 39408,
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
+    "triangle_count": 8966,
+    "vertex_count": 5171,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 1071296,
-    "path": "\\/?/<workspace>/eco-intent/araucaria-cunninghamii/dist/araucaria-cunninghamii.10d",
-    "sha256": "c1575507cfe5993ed0fdbb26425b25679701ed72b3cfe0668ba91e413d0a5c9f"
+    "bytes": 1416640,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\araucaria-cunninghamii\\subd_production16\\export\\araucaria-cunninghamii-pbr.10d",
+    "sha256": "421b3a48341c2ba0accb22736ba099e79ee1b142219e4b336af04d7a956bb209"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 178762,
-      "camera_distance_applied": 65.89827728271484,
-      "camera_distance_requested": 65.89827728271484,
+      "bytes": 4841451,
+      "camera_distance_applied": 65.9039535522461,
+      "camera_distance_requested": 65.9039535522461,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
-        -0.00011968612670898438,
-        20.0,
-        0.0
+        0.002799510955810547,
+        20.002655029296875,
+        -0.0051441192626953125
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "57156593d0b1a9e1a5327da4a8db66376b6250c4f8896714131781836e4aac19",
+      "sha256": "38bf8c2123d2e376fef4b9ecd47da3a316f0d296385d01ad9efc73d48f5cd02f",
       "width": 2048
     },
     {
-      "bytes": 184699,
-      "camera_distance_applied": 65.89827728271484,
-      "camera_distance_requested": 65.89827728271484,
+      "bytes": 4810474,
+      "camera_distance_applied": 65.9039535522461,
+      "camera_distance_requested": 65.9039535522461,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
-        -0.00011968612670898438,
-        20.0,
-        0.0
+        0.002799510955810547,
+        20.002655029296875,
+        -0.0051441192626953125
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "2563ddb10c2c645d7dd49924de756924046d41cf2099a6e662b2216795ffaba5",
+      "sha256": "400a4983c7e24b2aa155dd79f6f2bc930ab7e6354727501aaf18d6cb6adb548f",
       "width": 2048
     },
     {
-      "bytes": 186680,
-      "camera_distance_applied": 65.89827728271484,
-      "camera_distance_requested": 65.89827728271484,
+      "bytes": 4818172,
+      "camera_distance_applied": 65.9039535522461,
+      "camera_distance_requested": 65.9039535522461,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
-        -0.00011968612670898438,
-        20.0,
-        0.0
+        0.002799510955810547,
+        20.002655029296875,
+        -0.0051441192626953125
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "1ea5b115d1883941903cd287ec77cbe8b8174adb463a7f0fd97306a60f6f37bc",
+      "sha256": "46622e2346b3b50f56afced361d3e4b9703ffcaf83afc067afcd9c44d69969ef",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-26",
-  "slug": "araucaria-cunninghamii",
-  "inspected_by_generator": false
+  ]
 }
