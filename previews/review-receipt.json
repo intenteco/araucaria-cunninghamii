@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1422976,
-    "path": "\\\\?\\C:\\github\\eco-intent\\araucaria-cunninghamii\\dist\\araucaria-cunninghamii-pbr.10d",
+    "path": "araucaria-cunninghamii/dist/araucaria-cunninghamii-pbr.10d",
     "sha256": "5dee2048e40b9cdc0cbe15019d666d4c7360bb55a1fced877ef8e593c178f85d"
   },
   "textures": {
     "asset_key": "outputs/araucaria-cunninghamii-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\araucaria-cunninghamii\\dist\\araucaria-cunninghamii.hmc",
+    "hmc_path": "araucaria-cunninghamii/dist/araucaria-cunninghamii.hmc",
     "hmc_sha256": "a560b4a2945c8c22dca67aa64689891279a7e29180f9a7f053fd704fda57154d",
     "requested": 0,
     "resident": 0
