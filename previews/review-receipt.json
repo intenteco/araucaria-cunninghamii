@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
     "requested_camera_distance": 65.9039535522461,
     "screen_space_ao_available": true,
@@ -60,19 +60,21 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 1416640,
-    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\araucaria-cunninghamii\\subd_production16\\export\\araucaria-cunninghamii-pbr.10d",
-    "sha256": "421b3a48341c2ba0accb22736ba099e79ee1b142219e4b336af04d7a956bb209"
+    "bytes": 1422976,
+    "path": "\\\\?\\C:\\github\\eco-intent\\araucaria-cunninghamii\\dist\\araucaria-cunninghamii-pbr.10d",
+    "sha256": "5dee2048e40b9cdc0cbe15019d666d4c7360bb55a1fced877ef8e593c178f85d"
   },
   "textures": {
-    "auto_discovered": false,
+    "asset_key": "outputs/araucaria-cunninghamii-pbr.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\araucaria-cunninghamii\\dist\\araucaria-cunninghamii.hmc",
+    "hmc_sha256": "a560b4a2945c8c22dca67aa64689891279a7e29180f9a7f053fd704fda57154d",
     "requested": 0,
-    "resident": 0,
-    "status": "no external MAT4 textures referenced"
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 4841451,
+      "bytes": 697091,
       "camera_distance_applied": 65.9039535522461,
       "camera_distance_requested": 65.9039535522461,
       "camera_pitch": 0.2800000011920929,
@@ -83,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "38bf8c2123d2e376fef4b9ecd47da3a316f0d296385d01ad9efc73d48f5cd02f",
-      "width": 2048
+      "height": 768,
+      "sha256": "93487d82ac2a5d075d60b5679f437dd308e2fa0377e11a6be05e924ddfbd43dc",
+      "width": 768
     },
     {
-      "bytes": 4810474,
+      "bytes": 690128,
       "camera_distance_applied": 65.9039535522461,
       "camera_distance_requested": 65.9039535522461,
       "camera_pitch": 0.11999999731779099,
@@ -99,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "400a4983c7e24b2aa155dd79f6f2bc930ab7e6354727501aaf18d6cb6adb548f",
-      "width": 2048
+      "height": 768,
+      "sha256": "1d4f7bcadc9d657cf1380bd16f5336fc8f716ccd558c450ef568549026953abe",
+      "width": 768
     },
     {
-      "bytes": 4818172,
+      "bytes": 691382,
       "camera_distance_applied": 65.9039535522461,
       "camera_distance_requested": 65.9039535522461,
       "camera_pitch": 0.11999999731779099,
@@ -115,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "46622e2346b3b50f56afced361d3e4b9703ffcaf83afc067afcd9c44d69969ef",
-      "width": 2048
+      "height": 768,
+      "sha256": "9e8e8ce7c3b482f5e86010112d16a40c2076206cdf96196d2fdc7d950b912902",
+      "width": 768
     }
   ]
 }
